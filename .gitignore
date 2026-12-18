@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+build_env/
+
+# Builds: share LATE.exe through GitHub Releases instead
+Application/build/
+*.exe
+*.zip
+
+# Results written by LATE
+output/
